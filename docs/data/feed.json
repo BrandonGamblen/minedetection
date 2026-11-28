@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-28T07:53:19Z",
+ "generated_at": "2026-11-28T20:08:10Z",
  "sources": [
   {
    "name": "GDELT",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "name": "ReliefWeb",
@@ -13,6 +13,24 @@
   }
  ],
  "items": [
+  {
+   "id": "72fe29ce6af9ab25",
+   "title": "Child killed , father wounded in landmine blast in northern Syria",
+   "url": "https://aa.com.tr/en/middle-east/child-killed-father-wounded-in-landmine-blast-in-northern-syria/4141446",
+   "source": "aa.com.tr",
+   "published": "2026-11-28T16:15:00Z",
+   "origin": "news",
+   "country": "Turkey"
+  },
+  {
+   "id": "fa8d462131db23bc",
+   "title": "Unexploded Myanmar Military Drone and Bomb Found on Village Rooftop in Arakan",
+   "url": "https://www.bnionline.net/en/news/unexploded-myanmar-military-drone-and-bomb-found-village-rooftop-arakan",
+   "source": "bnionline.net",
+   "published": "2026-11-28T08:30:00Z",
+   "origin": "news",
+   "country": "Myanmar"
+  },
   {
    "id": "b1f532125a4a14c3",
    "title": "Panic as children discover unexploded 60mm bomb in Tigania , Meru",
