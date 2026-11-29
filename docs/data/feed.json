@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-11-29T07:29:14Z",
+ "generated_at": "2026-11-29T20:32:50Z",
  "sources": [
   {
    "name": "GDELT",
    "ok": true,
-   "count": 2
+   "count": 15
   },
   {
    "name": "ReliefWeb",
@@ -13,6 +13,42 @@
   }
  ],
  "items": [
+  {
+   "id": "6ed61a6b11fb1478",
+   "title": "AFGHANISTAN - BAMIYAN - CLEAR OF LANDMINES",
+   "url": "http://www.russiaherald.com/news/279473117/afghanistan-bamiyan-clear-of-landmines",
+   "source": "russiaherald.com",
+   "published": "2026-11-29T19:30:00Z",
+   "origin": "news",
+   "country": "Russia"
+  },
+  {
+   "id": "57a8ff61409864a5",
+   "title": "Ending decades of fear for residents , Bamiyan becomes Afghanistan first landmine - free province",
+   "url": "http://www.russiaherald.com/news/279473222/ending-decades-of-fear-for-residents-bamiyan-becomes-afghanistan-first-landmine-free-province",
+   "source": "russiaherald.com",
+   "published": "2026-11-29T19:30:00Z",
+   "origin": "news",
+   "country": "Russia"
+  },
+  {
+   "id": "5ac6fd2f258eabd9",
+   "title": "Feature : Ending decades of fear for residents , Bamiyan becomes Afghanistan first landmine - free province",
+   "url": "http://www.centralasiatimes.com/news/279472595/feature-ending-decades-of-fear-for-residents-bamiyan-becomes-afghanistan-first-landmine-free-province",
+   "source": "centralasiatimes.com",
+   "published": "2026-11-29T14:30:00Z",
+   "origin": "news",
+   "country": "Azerbaijan"
+  },
+  {
+   "id": "ff833789759ad029",
+   "title": "Zimbabwe requires US$52 . 7 million to finish landmine clearance by 2030",
+   "url": "https://www.newzimbabwe.com/zimbabwe-requires-us52-7-million-to-finish-landmine-clearance-by-2030/",
+   "source": "newzimbabwe.com",
+   "published": "2026-11-29T07:15:00Z",
+   "origin": "news",
+   "country": "Zimbabwe"
+  },
   {
    "id": "72fe29ce6af9ab25",
    "title": "Child killed , father wounded in landmine blast in northern Syria",
