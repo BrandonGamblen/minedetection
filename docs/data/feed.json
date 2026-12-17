@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-17T13:08:16Z",
+ "generated_at": "2026-12-17T22:09:28Z",
  "sources": [
   {
    "name": "GDELT",
-   "ok": false,
-   "error": "<urlopen error _ssl.c:994: The handshake operation timed out>"
+   "ok": true,
+   "count": 0
   },
   {
    "name": "ReliefWeb",
