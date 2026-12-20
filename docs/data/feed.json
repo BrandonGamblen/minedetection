@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-19T21:20:59Z",
+ "generated_at": "2026-12-20T05:05:57Z",
  "sources": [
   {
    "name": "GDELT",
@@ -165,15 +165,6 @@
    "published": "2026-11-22T20:30:00Z",
    "origin": "news",
    "country": "Israel"
-  },
-  {
-   "id": "19679eec64e4ddf0",
-   "title": "Beecroft Peninsula bushfire : RFS faces unexploded ordnance | Milton Ulladulla Times",
-   "url": "https://www.ulladullatimes.com.au/story/9395109/beecroft-peninsula-bushfire-rfs-faces-unexploded-ordnance/",
-   "source": "ulladullatimes.com.au",
-   "published": "2026-11-20T02:30:00Z",
-   "origin": "news",
-   "country": "Australia"
   }
  ]
 }
