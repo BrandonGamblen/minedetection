@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-20T12:22:08Z",
+ "generated_at": "2026-12-20T21:37:59Z",
  "sources": [
   {
    "name": "GDELT",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 0
   },
   {
    "name": "ReliefWeb",
