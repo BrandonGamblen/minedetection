@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-22T14:04:02Z",
+ "generated_at": "2026-12-22T23:09:20Z",
  "sources": [
   {
    "name": "GDELT",
@@ -156,15 +156,6 @@
    "published": "2026-11-24T21:30:00Z",
    "origin": "news",
    "country": "United States"
-  },
-  {
-   "id": "5d6b654753771768",
-   "title": "Landmine explosion kills 4 children , injures 2 in northwestern Syria",
-   "url": "https://www.middleeastmonitor.com/20261122-landmine-explosion-kills-4-children-injures-2-in-northwestern-syria/",
-   "source": "middleeastmonitor.com",
-   "published": "2026-11-22T20:30:00Z",
-   "origin": "news",
-   "country": "Israel"
   }
  ]
 }
