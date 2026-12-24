@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-24T13:54:55Z",
+ "generated_at": "2026-12-24T22:56:42Z",
  "sources": [
   {
    "name": "GDELT",
@@ -136,24 +136,6 @@
    "url": "https://www.theyeshivaworld.com/news/general/2627689/syria-return-us-weighs-sending-small-force-back-to-train-syrian-troops-in-demining.html",
    "source": "theyeshivaworld.com",
    "published": "2026-11-25T03:30:00Z",
-   "origin": "news",
-   "country": "United States"
-  },
-  {
-   "id": "076dd449b7763d4b",
-   "title": "Syria , Japan and UN discuss project to boost national mine action center",
-   "url": "https://sana.sy/en/syria/2361583/",
-   "source": "sana.sy",
-   "published": "2026-11-24T21:45:00Z",
-   "origin": "news",
-   "country": "Syria"
-  },
-  {
-   "id": "54198b009e07fa5e",
-   "title": "Global landmine casualties hit a five - year high , driven by Myanmar , Syria",
-   "url": "https://www.aljazeera.com/news/2026/11/24/global-landmine-casualties-hit-a-five-year-high-driven-by-myanmar-syria",
-   "source": "aljazeera.com",
-   "published": "2026-11-24T21:30:00Z",
    "origin": "news",
    "country": "United States"
   }
