@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-25T22:57:08Z",
+ "generated_at": "2026-12-26T05:57:38Z",
  "sources": [
   {
    "name": "GDELT",
-   "ok": true,
-   "count": 0
+   "ok": false,
+   "error": "HTTP Error 429: Too Many Requests"
   },
   {
    "name": "ReliefWeb",
@@ -93,15 +93,6 @@
    "published": "2026-11-26T06:15:00Z",
    "origin": "news",
    "country": "Kenya"
-  },
-  {
-   "id": "00c5021f9b9d01a9",
-   "title": "2 people killed as unexploded ordnance goes off in N . Afghanistan",
-   "url": "http://www.azerbaijannews.net/news/279449839/2-people-killed-as-unexploded-ordnance-goes-off-in-n-afghanistan",
-   "source": "azerbaijannews.net",
-   "published": "2026-11-26T01:15:00Z",
-   "origin": "news",
-   "country": "Azerbaijan"
   }
  ]
 }
