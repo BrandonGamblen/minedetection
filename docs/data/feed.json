@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T05:57:38Z",
+ "generated_at": "2026-12-26T13:08:39Z",
  "sources": [
   {
    "name": "GDELT",
@@ -84,15 +84,6 @@
    "published": "2026-11-28T08:30:00Z",
    "origin": "news",
    "country": "Myanmar"
-  },
-  {
-   "id": "b1f532125a4a14c3",
-   "title": "Panic as children discover unexploded 60mm bomb in Tigania , Meru",
-   "url": "https://www.the-star.co.ke/news/2026-11-26-panic-as-children-discover-unexploded-bomb-in-meru",
-   "source": "the-star.co.ke",
-   "published": "2026-11-26T06:15:00Z",
-   "origin": "news",
-   "country": "Kenya"
   }
  ]
 }
