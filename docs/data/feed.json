@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-28T06:40:35Z",
+ "generated_at": "2026-12-28T22:32:22Z",
  "sources": [
   {
    "name": "GDELT",
@@ -75,24 +75,6 @@
    "published": "2026-11-29T07:15:00Z",
    "origin": "news",
    "country": "Zimbabwe"
-  },
-  {
-   "id": "72fe29ce6af9ab25",
-   "title": "Child killed , father wounded in landmine blast in northern Syria",
-   "url": "https://aa.com.tr/en/middle-east/child-killed-father-wounded-in-landmine-blast-in-northern-syria/4141446",
-   "source": "aa.com.tr",
-   "published": "2026-11-28T16:15:00Z",
-   "origin": "news",
-   "country": "Turkey"
-  },
-  {
-   "id": "fa8d462131db23bc",
-   "title": "Unexploded Myanmar Military Drone and Bomb Found on Village Rooftop in Arakan",
-   "url": "https://www.bnionline.net/en/news/unexploded-myanmar-military-drone-and-bomb-found-village-rooftop-arakan",
-   "source": "bnionline.net",
-   "published": "2026-11-28T08:30:00Z",
-   "origin": "news",
-   "country": "Myanmar"
   }
  ]
 }
