@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-28T22:32:22Z",
+ "generated_at": "2026-12-29T07:11:12Z",
  "sources": [
   {
    "name": "GDELT",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 9
   },
   {
    "name": "ReliefWeb",
@@ -13,6 +13,69 @@
   }
  ],
  "items": [
+  {
+   "id": "64e1dbe8587284bb",
+   "title": "Landmine charity says Syrians still face horrific harm from war ordnance",
+   "url": "https://www.standard.co.uk/news/uk/syria-assad-scottish-middle-eastern-work-b1310457.html",
+   "source": "standard.co.uk",
+   "published": "2026-12-29T03:15:00Z",
+   "origin": "news",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "dae21bb7cdc09e7d",
+   "title": "Blast linked to unexploded ordnance kills 1 in Vietnam",
+   "url": "http://www.laosnews.net/news/279529262/blast-linked-to-unexploded-ordnance-kills-1-in-vietnam",
+   "source": "laosnews.net",
+   "published": "2026-12-28T11:15:00Z",
+   "origin": "news",
+   "country": "United States"
+  },
+  {
+   "id": "d96deb0cc67aedbb",
+   "title": "ANAMA discovers 73 landmines and 509 UXOs in Azerbaijan liberated areas",
+   "url": "https://www.azernews.az/nation/270022.html",
+   "source": "azernews.az",
+   "published": "2026-12-28T11:00:00Z",
+   "origin": "news",
+   "country": "Azerbaijan"
+  },
+  {
+   "id": "ee28c213c9b03c1d",
+   "title": "Syrian families return to al - Kabina despite ruined homes and landmines",
+   "url": "https://sana.sy/en/syria/2372094/",
+   "source": "sana.sy",
+   "published": "2026-12-28T10:15:00Z",
+   "origin": "news",
+   "country": "Syria"
+  },
+  {
+   "id": "6d9a715ac8975930",
+   "title": "Blast linked to unexploded ordnance kills 1 in Vietnam - Xinhua",
+   "url": "https://english.news.cn/asiapacific/20261228/2a494127ded345e49143e218391edd22/c.html",
+   "source": "english.news.cn",
+   "published": "2026-12-28T10:15:00Z",
+   "origin": "news",
+   "country": ""
+  },
+  {
+   "id": "29b116c8e78fbd24",
+   "title": "Azerbaijan discovers 73 more mines , 509 unexploded ordnance in liberated territories",
+   "url": "https://en.apa.az/incident/azerbaijan-discovers-73-more-mines-509-unexploded-ordnance-in-liberated-territories-544831",
+   "source": "en.apa.az",
+   "published": "2026-12-28T07:30:00Z",
+   "origin": "news",
+   "country": "Azerbaijan"
+  },
+  {
+   "id": "1b3b645c86bc72d0",
+   "title": "Somalia : Puntland Security Officer Killed , Three Wounded in Galgala Road Mine Blasts",
+   "url": "https://allafrica.com/stories/202612280090.html",
+   "source": "allafrica.com",
+   "published": "2026-12-28T07:00:00Z",
+   "origin": "news",
+   "country": "Nigeria"
+  },
   {
    "id": "76547d2893a0454b",
    "title": "Condition of man injured in landmine explosion in Azerbaijan Khojavend revealed",
