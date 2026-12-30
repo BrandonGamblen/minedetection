@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T06:34:01Z",
+ "generated_at": "2026-12-30T19:34:16Z",
  "sources": [
   {
    "name": "GDELT",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 51
   },
   {
    "name": "ReliefWeb",
@@ -14,11 +14,56 @@
  ],
  "items": [
   {
-   "id": "64e1dbe8587284bb",
+   "id": "cb07ef6a1a2c99bb",
+   "title": "Royals invited to recreate Diana famous landmine walk 30 years on",
+   "url": "https://www.dailymail.com/news/article-16401779/Royals-invited-recreate-Dianas-famous-landmine-walk-30-years-Wills-Harry-follows-footsteps.html",
+   "source": "dailymail.com",
+   "published": "2026-12-30T14:15:00Z",
+   "origin": "news",
+   "country": "United States"
+  },
+  {
+   "id": "aed7ed8dfb2564fe",
+   "title": "Two anti - tank mines discovered in Qyshk , Peja ; Pacolli says the consequences of war are still present",
+   "url": "https://albeu.com/english/two-anti-tank-mines-discovered-in-qyshk-peja-pacolli-says-the-consequences-of-war-are-still-present/1159388/",
+   "source": "albeu.com",
+   "published": "2026-12-29T23:00:00Z",
+   "origin": "news",
+   "country": "Albania"
+  },
+  {
+   "id": "72fe5bfad86d2a5f",
+   "title": "Arab News | Syria reports almost 4 , 000 mine - clearance operations in 11 months",
+   "url": "https://www.arabnews.com/middle-east/syria-reports-almost-4000-mine-clearance-operations-in-11-months-3018185",
+   "source": "arabnews.com",
+   "published": "2026-12-29T20:15:00Z",
+   "origin": "news",
+   "country": "Saudi Arabia"
+  },
+  {
+   "id": "e9a8392be4e3fc4b",
+   "title": "Syria carries out nearly 4 , 000 mine - clearance and war remnants operations in 2026",
+   "url": "https://sana.sy/en/syria/2372464/",
+   "source": "sana.sy",
+   "published": "2026-12-29T19:30:00Z",
+   "origin": "news",
+   "country": "Syria"
+  },
+  {
+   "id": "6c20400000eb9a9a",
    "title": "Landmine charity says Syrians still face horrific harm from war ordnance",
-   "url": "https://www.standard.co.uk/news/uk/syria-assad-scottish-middle-eastern-work-b1310457.html",
-   "source": "standard.co.uk",
-   "published": "2026-12-29T03:15:00Z",
+   "url": "https://www.clydebankpost.co.uk/news/national/26850446.landmine-charity-says-syrians-still-face-horrific-harm-war-ordnance/",
+   "source": "clydebankpost.co.uk",
+   "published": "2026-12-29T12:30:00Z",
+   "origin": "news",
+   "country": "United Kingdom"
+  },
+  {
+   "id": "715de1eaf9a12bb2",
+   "title": "Landmine charity says Syrians still face horrific harm from war ordnance | Harwich and Manningtree Standard",
+   "url": "https://www.harwichandmanningtreestandard.co.uk/news/national/26850446.landmine-charity-says-syrians-still-face-horrific-harm-war-ordnance/",
+   "source": "harwichandmanningtreestandard.co.uk",
+   "published": "2026-12-29T11:15:00Z",
    "origin": "news",
    "country": "United Kingdom"
   },
