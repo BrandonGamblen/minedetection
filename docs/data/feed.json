@@ -1,10 +1,10 @@
 {
- "generated_at": "2026-12-30T19:34:16Z",
+ "generated_at": "2026-12-31T06:25:37Z",
  "sources": [
   {
    "name": "GDELT",
    "ok": true,
-   "count": 51
+   "count": 38
   },
   {
    "name": "ReliefWeb",
