@@ -1,10 +1,10 @@
 {
- "generated_at": "2027-01-02T06:22:26Z",
+ "generated_at": "2027-01-02T18:27:35Z",
  "sources": [
   {
    "name": "GDELT",
-   "ok": false,
-   "error": "HTTP Error 429: Too Many Requests"
+   "ok": true,
+   "count": 4
   },
   {
    "name": "ReliefWeb",
@@ -13,6 +13,15 @@
   }
  ],
  "items": [
+  {
+   "id": "280a7e64428fb17e",
+   "title": "Arab News | Yemen army accuses Houthis of planting mines , says 829 militia killed in latest fighting",
+   "url": "https://www.arabnews.com/middle-east/yemen-army-accuses-houthis-of-planting-mines-says-829-militia-killed-in-latest-fighting-3018582",
+   "source": "arabnews.com",
+   "published": "2027-01-02T15:15:00Z",
+   "origin": "news",
+   "country": "Saudi Arabia"
+  },
   {
    "id": "2b6a6045fa04416e",
    "title": "Guterres : 29 suspected hazardous mine areas in Cyprus remain uncleared",
